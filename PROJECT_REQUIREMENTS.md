@@ -104,9 +104,11 @@ Required for:
 -   One POST to trigger ETL
 -   One GET to query results
 
-#### ✔ Automation
+#### ✔ Linting and type checking automation
 
 Provide a way to run ruff and mypy easily.
+
+It can be a pre-commit hook, a shell script, makefile or whatever mean to run both tools with a single command.
 
 ### 3. ETL Requirements
 
